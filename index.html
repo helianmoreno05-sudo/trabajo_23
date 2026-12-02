@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App del Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>App del Clima</h1>
+
+        <div class="buscador">
+            <input type="text" id="ciudad" placeholder="Escribe una ciudad">
+            <button id="btnBuscar">Buscar</button>
+            <button id="btnRefrescar">Refrescar</button>
+        </div>
+
+        <p id="estado">Buscando tu ubicacion...</p>
+
+        <div id="actual" class="actual oculto">
+            <h2 id="lugar"></h2>
+            <p id="icono" class="icono"></p>
+            <p id="temperatura" class="temperatura"></p>
+            <p id="descripcion"></p>
+            <div class="datos">
+                <p>Viento: <b id="viento"></b></p>
+                <p>Prob. de lluvia: <b id="lluvia"></b></p>
+            </div>
+        </div>
+
+        <h3 class="oculto" id="tituloAntes">Ultimas 24 horas</h3>
+        <div id="antes" class="horas"></div>
+
+        <h3 class="oculto" id="tituloDespues">Proximas 24 horas</h3>
+        <div id="despues" class="horas"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

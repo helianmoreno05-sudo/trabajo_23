@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(to bottom, #4a90e2, #a7d0f5);
+    min-height: 100vh;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h3 {
+    color: white;
+}
+
+.buscador {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.buscador input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.buscador button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1c3d6e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#estado {
+    color: white;
+    text-align: center;
+}
+
+.oculto {
+    display: none;
+}
+
+.actual {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    animation: aparecer 0.6s;
+}
+
+.actual h2 {
+    margin: 0;
+}
+
+.icono {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.temperatura {
+    font-size: 45px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.datos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.horas {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.hora {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    min-width: 75px;
+    text-align: center;
+    font-size: 14px;
+    animation: aparecer 0.6s;
+}
+
+.hora p {
+    margin: 4px 0;
+}
+
+.hora .emoji {
+    font-size: 24px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
